@@ -1,0 +1,399 @@
+        :root {
+            --bg-1: #07141f;
+            --bg-2: #0f2234;
+            --bg-3: #16344a;
+            --panel: #101d2a;
+            --panel-border: #35526a;
+            --ink: #e8f4ff;
+            --subtle: #98b6cb;
+            --ok: #5be98d;
+            --warn: #ffd166;
+            --danger: #ff6b6b;
+            --team-a: #4ea5ff;
+            --team-b: #ff7d73;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        body.game-page {
+            margin: 0;
+            min-height: 100%;
+            font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+            color: var(--ink);
+            background:
+                radial-gradient(circle at 15% 15%, #224b68 0%, transparent 40%),
+                radial-gradient(circle at 82% 10%, #35522e 0%, transparent 37%),
+                linear-gradient(160deg, var(--bg-1) 0%, var(--bg-2) 48%, var(--bg-3) 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0;
+        }
+
+        #battleLog,
+        #turnInfo,
+        #queueInfo {
+            display: none;
+        }
+
+        .app {
+            position: relative;
+            width: calc(100vh * 4 / 3);
+            height: 100vh;
+            max-width: 100vw;
+            max-height: 100vh;
+        }
+
+        @media (max-aspect-ratio: 4/3) {
+            .app {
+                width: 100vw;
+                height: calc(100vw * 3 / 4);
+            }
+        }
+
+        .arena-wrap {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            background: rgba(9, 18, 29, 0.86);
+            border: 0;
+            border-radius: 0;
+            overflow: hidden;
+            box-shadow: none;
+        }
+
+        canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+            background: #091420;
+            touch-action: none;
+        }
+
+        .hud-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 10px;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .top-hud {
+            width: 100%;
+        }
+
+        .pill {
+            background: #14283a;
+            border: 1px solid #35526a;
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-size: 12px;
+            color: #d2e9fb;
+            backdrop-filter: blur(1px);
+        }
+
+        .pause-btn {
+            pointer-events: auto;
+            margin: 0 auto;
+            --bs-btn-bg: #f8e980;
+            --bs-btn-border-color: #f5dc6d;
+            --bs-btn-color: #2b2209;
+            --bs-btn-hover-bg: #f0d65e;
+            --bs-btn-hover-border-color: #f5dc6d;
+            --bs-btn-hover-color: #2b2209;
+            --bs-btn-active-bg: #e7c942;
+            --bs-btn-active-border-color: #e7c942;
+            --bs-btn-active-color: #2b2209;
+            --bs-btn-focus-shadow-rgb: 245, 220, 109;
+            transition: transform 0.15s ease;
+        }
+
+        .pause-btn:hover {
+            transform: translateY(-1px);
+        }
+
+        .log {
+            align-self: flex-start;
+            width: min(390px, 62%);
+            font-size: 12px;
+            line-height: 1.4;
+            background: rgba(11, 21, 33, 0.83);
+            border: 1px solid #2a445a;
+            border-radius: 10px;
+            padding: 8px;
+            color: #b8d2e7;
+            max-height: 132px;
+            overflow: auto;
+            text-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
+        }
+
+        .quiz-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(4, 10, 16, 0.2) 0%, rgba(4, 10, 16, 0.5) 72%, rgba(4, 10, 16, 0.66) 100%);
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding: 14px;
+            pointer-events: none;
+            z-index: 3;
+            opacity: 1;
+            transform: translateY(0);
+            transition: background 0.24s ease, opacity 0.24s ease, transform 0.24s ease;
+        }
+
+        .quiz-overlay.passive {
+            background: linear-gradient(180deg, rgba(4, 10, 16, 0.08) 0%, rgba(4, 10, 16, 0.22) 70%, rgba(4, 10, 16, 0.35) 100%);
+        }
+
+        .quiz-overlay.hidden {
+            opacity: 0;
+            transform: translateY(16px);
+        }
+
+        .quiz-overlay.hidden .quiz-card {
+            pointer-events: none;
+        }
+
+        .quiz-card {
+            width: min(980px, 100%);
+            background: rgba(12, 24, 35, 0.88);
+            border-radius: 14px;
+            pointer-events: auto;
+            box-shadow: 0 10px 34px rgba(0, 0, 0, 0.25);
+        }
+
+        .quiz-card .card-body {
+            padding: 10px;
+            display: grid;
+            gap: 8px;
+        }
+
+        .timer-block {
+            display: block;
+            margin-bottom: -4px;
+        }
+
+        .timer-track {
+            height: 6px;
+            border: 1px solid #40617c;
+            border-radius: 999px;
+            overflow: hidden;
+            background: #0b1623;
+        }
+
+        .timer-bar {
+            height: 100%;
+            width: 100%;
+            background: linear-gradient(90deg, #5be98d 0%, #ffd166 60%, #ff6b6b 100%);
+            transform-origin: left center;
+            transition: width 0.08s linear;
+        }
+
+        .question {
+            background: #102233;
+            border: 1px solid #2d4a61;
+            border-radius: 12px;
+            padding: 10px 12px;
+            font-size: clamp(16px, 2vw, 24px);
+            font-weight: 700;
+            color: #f4fbff;
+            align-items: center;
+            text-align: center;
+        }
+
+        .answers {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
+        }
+
+        .answer-btn {
+            border: 1px solid #35526a;
+            background: linear-gradient(180deg, #193348 0%, #112435 100%);
+            color: #e9f7ff;
+            border-radius: 10px;
+            font-size: clamp(15px, 1.7vw, 20px);
+            font-weight: 700;
+            min-height: 52px;
+            cursor: pointer;
+            padding: 8px;
+            text-align: left;
+            transition: transform 0.12s ease, border-color 0.12s ease;
+        }
+
+        .answer-btn:hover:not(:disabled) {
+            transform: translateY(-1px);
+            border-color: #7cb5dd;
+        }
+
+        .answer-btn:disabled {
+            cursor: default;
+            opacity: 0.93;
+        }
+
+        .answer-btn.correct {
+            border-color: #5be98d;
+            background: linear-gradient(180deg, #1d4b35 0%, #153627 100%);
+        }
+
+        .answer-btn.wrong {
+            border-color: #ff7d73;
+            background: linear-gradient(180deg, #5b2323 0%, #401717 100%);
+        }
+
+        .message {
+            min-height: 24px;
+            font-size: 14px;
+            color: #ffe99e;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .hint {
+            font-size: 11px;
+            color: #8fb2c9;
+        }
+
+        @media (max-width: 920px) {
+            .pause-btn {
+                margin: 0 auto;
+            }
+
+            .log {
+                width: min(420px, 100%);
+            }
+
+            .top-hud {
+                align-items: center;
+            }
+        }
+
+        @media (max-width: 640px) {
+            body.game-page {
+                padding: 0;
+            }
+
+            .hud-overlay {
+                padding: 8px;
+            }
+
+            .pill {
+                font-size: 11px;
+            }
+
+            .quiz-card .card-body {
+                padding: 8px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            html,
+            body {
+                overflow: hidden;
+            }
+
+            body.game-page {
+                align-items: flex-start;
+            }
+
+            .app {
+                width: 100vw;
+                height: 100dvh;
+                max-width: none;
+                max-height: none;
+                display: grid;
+                grid-template-rows: minmax(0, 60dvh) minmax(0, 40dvh);
+            }
+
+            .arena-wrap {
+                width: 100%;
+                height: 100%;
+                aspect-ratio: auto;
+                overflow: hidden;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .arena-wrap canvas {
+                width: auto;
+                height: 100%;
+                min-width: 100%;
+                aspect-ratio: 4 / 3;
+            }
+
+            .hud-overlay {
+                padding: 8px;
+            }
+
+            .quiz-overlay {
+                position: static;
+                inset: auto;
+                display: block;
+                padding: 8px;
+                background: #0f1c29;
+                opacity: 1;
+                transform: none;
+                pointer-events: auto;
+                transition: none;
+                height: 100%;
+                overflow: auto;
+            }
+
+            .quiz-overlay.passive {
+                background: #0f1c29;
+            }
+
+            .quiz-overlay.hidden {
+                opacity: 1;
+                transform: none;
+            }
+
+            .quiz-overlay.hidden .quiz-card {
+                pointer-events: auto;
+            }
+
+            .quiz-card {
+                width: 100%;
+                max-width: none;
+                margin: 0;
+                min-height: 100%;
+            }
+
+            .question {
+                min-height: 54px;
+                font-size: 15px;
+            }
+
+            .answers {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 6px;
+            }
+
+            .answer-btn {
+                min-height: 42px;
+                font-size: 12px;
+                padding: 7px 6px;
+            }
+
+            .message {
+                font-size: 12px;
+            }
+
+            .hint {
+                font-size: 10px;
+            }
+        }

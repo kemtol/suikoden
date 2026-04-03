@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trivia Battle Kids - Turn Based</title>
+    <link rel="stylesheet" href="./vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body class="game-page">
+    <main class="app container-fluid px-0">
+        <section class="arena-wrap">
+            <canvas id="arena" width="960" height="720"></canvas>
+            <div class="hud-overlay">
+                <div class="top-hud d-flex flex-wrap align-items-center justify-content-center w-100 gap-2">
+                    <div id="turnInfo" class="pill">Giliran: -</div>
+                    <div id="queueInfo" class="pill">Antrian turn: -</div>
+                    <button id="pauseBtn" class="pause-btn btn btn-warning rounded-pill fw-semibold px-3 py-2" type="button">Pause</button>
+                </div>
+                <div id="battleLog" class="log"></div>
+            </div>
+        </section>
+        <section id="quizOverlay" class="quiz-overlay">
+            <div class="quiz-card card border-0">
+                <div class="card-body p-2 d-grid gap-2">
+                    <div class="timer-block">
+                        <div class="timer-track">
+                            <div id="timerBar" class="timer-bar"></div>
+                        </div>
+                    </div>
+                    <div id="questionText" class="question">Pertanyaan akan muncul di sini...</div>
+                    <div id="answers" class="answers"></div>
+                    <div id="message" class="message"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="./vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="./vendor/jquery/jquery-3.7.1.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>

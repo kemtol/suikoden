@@ -1,0 +1,902 @@
+[
+  {
+    "q": "Warna pisang matang biasanya...",
+    "correct": "Kuning",
+    "wrong": [
+      "Biru",
+      "Ungu",
+      "Hitam"
+    ]
+  },
+  {
+    "q": "Warna rumput biasanya...",
+    "correct": "Hijau",
+    "wrong": [
+      "Merah",
+      "Biru",
+      "Pink"
+    ]
+  },
+  {
+    "q": "Warna tomat matang biasanya...",
+    "correct": "Merah",
+    "wrong": [
+      "Hitam",
+      "Biru",
+      "Ungu"
+    ]
+  },
+  {
+    "q": "Warna jeruk biasanya...",
+    "correct": "Oranye",
+    "wrong": [
+      "Hijau",
+      "Biru",
+      "Ungu"
+    ]
+  },
+  {
+    "q": "Warna awan di siang cerah biasanya...",
+    "correct": "Putih",
+    "wrong": [
+      "Hitam",
+      "Ungu",
+      "Cokelat"
+    ]
+  },
+  {
+    "q": "Warna langit saat siang biasanya...",
+    "correct": "Biru",
+    "wrong": [
+      "Merah",
+      "Hitam",
+      "Abu-abu"
+    ]
+  },
+  {
+    "q": "Warna arang biasanya...",
+    "correct": "Hitam",
+    "wrong": [
+      "Putih",
+      "Pink",
+      "Hijau"
+    ]
+  },
+  {
+    "q": "Warna susu biasanya...",
+    "correct": "Putih",
+    "wrong": [
+      "Hitam",
+      "Merah",
+      "Ungu"
+    ]
+  },
+  {
+    "q": "Warna stroberi matang biasanya...",
+    "correct": "Merah",
+    "wrong": [
+      "Biru",
+      "Hijau",
+      "Abu-abu"
+    ]
+  },
+  {
+    "q": "Warna terong biasanya...",
+    "correct": "Ungu",
+    "wrong": [
+      "Kuning",
+      "Biru",
+      "Putih"
+    ]
+  },
+  {
+    "q": "Warna salju biasanya...",
+    "correct": "Putih",
+    "wrong": [
+      "Hijau",
+      "Hitam",
+      "Merah"
+    ]
+  },
+  {
+    "q": "Warna laut saat cerah biasanya...",
+    "correct": "Biru",
+    "wrong": [
+      "Merah",
+      "Kuning",
+      "Ungu"
+    ]
+  },
+  {
+    "q": "Warna cokelat batangan biasanya...",
+    "correct": "Cokelat",
+    "wrong": [
+      "Biru",
+      "Pink",
+      "Ungu"
+    ]
+  },
+  {
+    "q": "Warna daun muda biasanya...",
+    "correct": "Hijau",
+    "wrong": [
+      "Hitam",
+      "Putih",
+      "Biru"
+    ]
+  },
+  {
+    "q": "Warna wortel biasanya...",
+    "correct": "Oranye",
+    "wrong": [
+      "Ungu",
+      "Biru",
+      "Hitam"
+    ]
+  },
+  {
+    "q": "Hewan yang bilang 'meong' adalah...",
+    "correct": "Kucing",
+    "wrong": [
+      "Sapi",
+      "Ayam",
+      "Ikan"
+    ]
+  },
+  {
+    "q": "Hewan yang bilang 'guk guk' adalah...",
+    "correct": "Anjing",
+    "wrong": [
+      "Kucing",
+      "Ayam",
+      "Ikan"
+    ]
+  },
+  {
+    "q": "Bunyi ayam jantan adalah...",
+    "correct": "Kukuruyuk",
+    "wrong": [
+      "Mbee",
+      "Mooo",
+      "Kwek"
+    ]
+  },
+  {
+    "q": "Bunyi kambing adalah...",
+    "correct": "Mbee",
+    "wrong": [
+      "Miaw",
+      "Kukuruyuk",
+      "Mooo"
+    ]
+  },
+  {
+    "q": "Bunyi sapi adalah...",
+    "correct": "Mooo",
+    "wrong": [
+      "Mbee",
+      "Kwek",
+      "Miaw"
+    ]
+  },
+  {
+    "q": "Bunyi bebek adalah...",
+    "correct": "Kwek",
+    "wrong": [
+      "Mooo",
+      "Mbee",
+      "Miaw"
+    ]
+  },
+  {
+    "q": "Hewan yang punya belalai adalah...",
+    "correct": "Gajah",
+    "wrong": [
+      "Ayam",
+      "Kucing",
+      "Kelinci"
+    ]
+  },
+  {
+    "q": "Hewan yang punya surai adalah...",
+    "correct": "Singa",
+    "wrong": [
+      "Ikan",
+      "Bebek",
+      "Kucing"
+    ]
+  },
+  {
+    "q": "Hewan yang suka pisang adalah...",
+    "correct": "Monyet",
+    "wrong": [
+      "Ikan",
+      "Ayam",
+      "Kelinci"
+    ]
+  },
+  {
+    "q": "Hewan yang hidup di kolam adalah...",
+    "correct": "Ikan",
+    "wrong": [
+      "Ayam",
+      "Kucing",
+      "Sapi"
+    ]
+  },
+  {
+    "q": "Hewan yang bisa terbang di langit adalah...",
+    "correct": "Burung",
+    "wrong": [
+      "Ikan",
+      "Kuda",
+      "Kelinci"
+    ]
+  },
+  {
+    "q": "Hewan yang melompat dan suka wortel adalah...",
+    "correct": "Kelinci",
+    "wrong": [
+      "Ayam",
+      "Ikan",
+      "Bebek"
+    ]
+  },
+  {
+    "q": "Hewan yang jalannya lambat dan bercangkang adalah...",
+    "correct": "Kura-kura",
+    "wrong": [
+      "Kucing",
+      "Burung",
+      "Ayam"
+    ]
+  },
+  {
+    "q": "Hewan yang tinggal di kandang ayam adalah...",
+    "correct": "Ayam",
+    "wrong": [
+      "Ikan",
+      "Kucing",
+      "Kelinci"
+    ]
+  },
+  {
+    "q": "Hewan yang bisa ditunggangi adalah...",
+    "correct": "Kuda",
+    "wrong": [
+      "Ikan",
+      "Ayam",
+      "Bebek"
+    ]
+  },
+  {
+    "q": "Kita melihat dengan...",
+    "correct": "Mata",
+    "wrong": [
+      "Telinga",
+      "Hidung",
+      "Kaki"
+    ]
+  },
+  {
+    "q": "Kita mendengar dengan...",
+    "correct": "Telinga",
+    "wrong": [
+      "Mata",
+      "Siku",
+      "Lutut"
+    ]
+  },
+  {
+    "q": "Kita mencium bau dengan...",
+    "correct": "Hidung",
+    "wrong": [
+      "Mata",
+      "Tangan",
+      "Kaki"
+    ]
+  },
+  {
+    "q": "Kita makan dengan...",
+    "correct": "Mulut",
+    "wrong": [
+      "Lutut",
+      "Siku",
+      "Bahu"
+    ]
+  },
+  {
+    "q": "Kita memegang mainan dengan...",
+    "correct": "Tangan",
+    "wrong": [
+      "Hidung",
+      "Telinga",
+      "Punggung"
+    ]
+  },
+  {
+    "q": "Kita berjalan dengan...",
+    "correct": "Kaki",
+    "wrong": [
+      "Mata",
+      "Telinga",
+      "Rambut"
+    ]
+  },
+  {
+    "q": "Topi dipakai di...",
+    "correct": "Kepala",
+    "wrong": [
+      "Kaki",
+      "Tangan",
+      "Siku"
+    ]
+  },
+  {
+    "q": "Jari ada di...",
+    "correct": "Tangan",
+    "wrong": [
+      "Rambut",
+      "Perut",
+      "Punggung"
+    ]
+  },
+  {
+    "q": "Gigi ada di...",
+    "correct": "Mulut",
+    "wrong": [
+      "Telinga",
+      "Lutut",
+      "Siku"
+    ]
+  },
+  {
+    "q": "Rambut ada di...",
+    "correct": "Kepala",
+    "wrong": [
+      "Kaki",
+      "Tangan",
+      "Dagu"
+    ]
+  },
+  {
+    "q": "Lutut ada di...",
+    "correct": "Kaki",
+    "wrong": [
+      "Tangan",
+      "Kepala",
+      "Hidung"
+    ]
+  },
+  {
+    "q": "Kita berkedip dengan...",
+    "correct": "Mata",
+    "wrong": [
+      "Mulut",
+      "Kaki",
+      "Siku"
+    ]
+  },
+  {
+    "q": "Siku adalah bagian dari...",
+    "correct": "Tangan",
+    "wrong": [
+      "Hidung",
+      "Kepala",
+      "Mata"
+    ]
+  },
+  {
+    "q": "Kita menendang bola dengan...",
+    "correct": "Kaki",
+    "wrong": [
+      "Mata",
+      "Telinga",
+      "Rambut"
+    ]
+  },
+  {
+    "q": "Pipi ada di...",
+    "correct": "Wajah",
+    "wrong": [
+      "Tangan",
+      "Kaki",
+      "Punggung"
+    ]
+  },
+  {
+    "q": "Angka setelah 1 adalah...",
+    "correct": "2",
+    "wrong": [
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "q": "Angka setelah 2 adalah...",
+    "correct": "3",
+    "wrong": [
+      "1",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "q": "Angka setelah 3 adalah...",
+    "correct": "4",
+    "wrong": [
+      "2",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "q": "Angka setelah 4 adalah...",
+    "correct": "5",
+    "wrong": [
+      "3",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "q": "Angka setelah 5 adalah...",
+    "correct": "6",
+    "wrong": [
+      "4",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "q": "Angka setelah 6 adalah...",
+    "correct": "7",
+    "wrong": [
+      "5",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "q": "Angka sebelum 3 adalah...",
+    "correct": "2",
+    "wrong": [
+      "1",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "q": "Angka sebelum 4 adalah...",
+    "correct": "3",
+    "wrong": [
+      "2",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "q": "Angka sebelum 5 adalah...",
+    "correct": "4",
+    "wrong": [
+      "3",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "q": "Angka sebelum 6 adalah...",
+    "correct": "5",
+    "wrong": [
+      "4",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "q": "Angka sebelum 7 adalah...",
+    "correct": "6",
+    "wrong": [
+      "5",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "q": "Angka terbesar dari 1, 2, 3 adalah...",
+    "correct": "3",
+    "wrong": [
+      "1",
+      "2",
+      "0"
+    ]
+  },
+  {
+    "q": "Angka terkecil dari 4, 2, 5 adalah...",
+    "correct": "2",
+    "wrong": [
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "q": "1 + 1 = ...",
+    "correct": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "q": "2 + 1 = ...",
+    "correct": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "q": "2 + 2 = ...",
+    "correct": "4",
+    "wrong": [
+      "3",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "q": "3 + 1 = ...",
+    "correct": "4",
+    "wrong": [
+      "2",
+      "3",
+      "5"
+    ]
+  },
+  {
+    "q": "3 + 2 = ...",
+    "correct": "5",
+    "wrong": [
+      "4",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "q": "4 + 1 = ...",
+    "correct": "5",
+    "wrong": [
+      "3",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "q": "5 - 1 = ...",
+    "correct": "4",
+    "wrong": [
+      "3",
+      "5",
+      "2"
+    ]
+  },
+  {
+    "q": "4 - 1 = ...",
+    "correct": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "q": "3 - 1 = ...",
+    "correct": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "q": "2 - 1 = ...",
+    "correct": "1",
+    "wrong": [
+      "0",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "q": "Jumlah jari di satu tangan biasanya...",
+    "correct": "5",
+    "wrong": [
+      "3",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "q": "Jumlah roda sepeda biasanya...",
+    "correct": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "q": "Angka setelah 9 adalah...",
+    "correct": "10",
+    "wrong": [
+      "8",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "q": "Angka ini namanya nol: ...",
+    "correct": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "q": "Jika punya 2 apel lalu tambah 1, jadi...",
+    "correct": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "q": "Jika punya 5 balon lalu pecah 1, sisa...",
+    "correct": "4",
+    "wrong": [
+      "3",
+      "5",
+      "2"
+    ]
+  },
+  {
+    "q": "Dari angka 1 sampai 5, yang paling besar adalah...",
+    "correct": "5",
+    "wrong": [
+      "3",
+      "4",
+      "2"
+    ]
+  },
+  {
+    "q": "Bentuk bola adalah...",
+    "correct": "Bulat",
+    "wrong": [
+      "Kotak",
+      "Segitiga",
+      "Panjang"
+    ]
+  },
+  {
+    "q": "Segitiga punya ... sisi.",
+    "correct": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "q": "Persegi punya ... sisi.",
+    "correct": "4",
+    "wrong": [
+      "3",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "q": "Bentuk roda adalah...",
+    "correct": "Lingkaran",
+    "wrong": [
+      "Segitiga",
+      "Persegi",
+      "Bintang"
+    ]
+  },
+  {
+    "q": "Bentuk buku biasanya...",
+    "correct": "Persegi panjang",
+    "wrong": [
+      "Lingkaran",
+      "Segitiga",
+      "Bulat"
+    ]
+  },
+  {
+    "q": "Atap rumah di gambar sering berbentuk...",
+    "correct": "Segitiga",
+    "wrong": [
+      "Lingkaran",
+      "Oval",
+      "Bintang"
+    ]
+  },
+  {
+    "q": "Bentuk koin adalah...",
+    "correct": "Lingkaran",
+    "wrong": [
+      "Persegi",
+      "Segitiga",
+      "Panjang"
+    ]
+  },
+  {
+    "q": "Biskuit kotak bentuknya...",
+    "correct": "Persegi",
+    "wrong": [
+      "Lingkaran",
+      "Segitiga",
+      "Oval"
+    ]
+  },
+  {
+    "q": "Jendela kotak bentuknya...",
+    "correct": "Persegi",
+    "wrong": [
+      "Bulat",
+      "Segitiga",
+      "Oval"
+    ]
+  },
+  {
+    "q": "Bentuk jam dinding bulat adalah...",
+    "correct": "Lingkaran",
+    "wrong": [
+      "Persegi",
+      "Segitiga",
+      "Panjang"
+    ]
+  },
+  {
+    "q": "Matahari terbit biasanya saat...",
+    "correct": "Pagi",
+    "wrong": [
+      "Malam",
+      "Tengah malam",
+      "Larut malam"
+    ]
+  },
+  {
+    "q": "Kita biasanya tidur saat...",
+    "correct": "Malam",
+    "wrong": [
+      "Pagi",
+      "Siang",
+      "Sore"
+    ]
+  },
+  {
+    "q": "Kita biasanya sarapan saat...",
+    "correct": "Pagi",
+    "wrong": [
+      "Malam",
+      "Tengah malam",
+      "Larut malam"
+    ]
+  },
+  {
+    "q": "Untuk menulis di kertas, kita pakai...",
+    "correct": "Pensil",
+    "wrong": [
+      "Sendok",
+      "Sepatu",
+      "Bantal"
+    ]
+  },
+  {
+    "q": "Untuk menggambar warna-warni, kita pakai...",
+    "correct": "Krayon",
+    "wrong": [
+      "Panci",
+      "Batu",
+      "Sisir"
+    ]
+  },
+  {
+    "q": "Untuk minum air, kita pakai...",
+    "correct": "Gelas",
+    "wrong": [
+      "Topi",
+      "Sepatu",
+      "Payung"
+    ]
+  },
+  {
+    "q": "Untuk makan sup, kita pakai...",
+    "correct": "Sendok",
+    "wrong": [
+      "Sapu",
+      "Pensil",
+      "Sisir"
+    ]
+  },
+  {
+    "q": "Untuk memotong kertas, kita pakai...",
+    "correct": "Gunting",
+    "wrong": [
+      "Bantal",
+      "Sandal",
+      "Sendok"
+    ]
+  },
+  {
+    "q": "Saat hujan, kita pakai...",
+    "correct": "Payung",
+    "wrong": [
+      "Kipas",
+      "Bola",
+      "Penggaris"
+    ]
+  },
+  {
+    "q": "Saat ke sekolah, kita bawa...",
+    "correct": "Tas",
+    "wrong": [
+      "Bantal",
+      "Wajan",
+      "Payung pantai"
+    ]
+  },
+  {
+    "q": "Naik ke lantai atas biasanya lewat...",
+    "correct": "Tangga",
+    "wrong": [
+      "Bantal",
+      "Lemari",
+      "Karpet"
+    ]
+  },
+  {
+    "q": "Kendaraan yang berjalan di rel adalah...",
+    "correct": "Kereta api",
+    "wrong": [
+      "Sepeda",
+      "Perahu",
+      "Skuter"
+    ]
+  },
+  {
+    "q": "Kendaraan dengan dua roda adalah...",
+    "correct": "Sepeda",
+    "wrong": [
+      "Kapal",
+      "Kereta api",
+      "Perahu"
+    ]
+  },
+  {
+    "q": "Lampu dinyalakan saat keadaan...",
+    "correct": "Gelap",
+    "wrong": [
+      "Terang sekali",
+      "Siang terik",
+      "Pelangi"
+    ]
+  },
+  {
+    "q": "Untuk merapikan rambut, kita pakai...",
+    "correct": "Sisir",
+    "wrong": [
+      "Sendok",
+      "Piring",
+      "Buku"
+    ]
+  }
+]
